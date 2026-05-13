@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Felipe 👋
 
-<!--
-**FRMartiins/FRMartiins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Front-End Developer in progress based in Australia, currently building projects with HTML, CSS, JavaScript and React.
 
-Here are some ideas to get you started:
+I have experience working in fast-paced production environments, solving practical problems, managing deadlines and delivering high-quality work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- JavaScript
+- React
+- Responsive Web Design
+- Git & GitHub
+
+## Projects
+I'm currently improving my portfolio and building practical front-end projects.
+
+## Contact
+- GitHub: @FRMartiins
